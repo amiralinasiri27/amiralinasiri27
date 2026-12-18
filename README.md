@@ -32,7 +32,7 @@ I'm particularly interested in developing AI-powered applications, deep learning
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,typescript,react,flask,postgres,mysql,pytorch,opencv,sklearn,git,github,gitlab,linux,vscode,solidity&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,typescript,react,flask,postgres,mysql,pytorch,opencv,sklearn,git,github,linux,solidity&theme=dark" />
 </p>
 
 <br>
@@ -48,9 +48,6 @@ I'm particularly interested in developing AI-powered applications, deep learning
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amiralinasiri27&layout=compact&theme=chartreuse-dark&hide_border=true" />
 </p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=amiralinasiri27&theme=chartreuse-dark&hide_border=true&area=true" />
-</p>
 
 <br>
 
