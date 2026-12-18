@@ -39,22 +39,6 @@ I'm particularly interested in developing AI-powered applications, deep learning
 <hr>
 <br>
 
-<!-- ================= INTERESTS ================= -->
-
-## Areas of Interest
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-00FF00?style=flat-square&labelColor=101810" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-00FF00?style=flat-square&labelColor=101810" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-00FF00?style=flat-square&labelColor=101810" />
-  <img src="https://img.shields.io/badge/LLM%20Engineering-00FF00?style=flat-square&labelColor=101810" />
-  <img src="https://img.shields.io/badge/AI%20Agents-00FF00?style=flat-square&labelColor=101810" />
-</p>
-
-<br>
-<hr>
-<br>
-
 <!-- ================= GITHUB STATS ================= -->
 
 ## GitHub Statistics
