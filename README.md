@@ -1,9 +1,8 @@
 
 <!-- ================= HEADER ================= -->
 
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=65&pause=1500&color=00FF00&center=true&vCenter=true&width=1000&height=100&lines=AMIRALI+NASIRI" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=65&pause=1500&color=00FF00&center=true&vCenter=true&width=1000&height=100&lines=AMIRALI+NASIRI" alt="Amirali Nasiri" />
 </p>
 
 <h3 align="center">
@@ -15,85 +14,50 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HOPE-00FF00?style=for-the-badge&labelColor=101810&color=00FF00" />
+  <img src="https://img.shields.io/badge/HOPE-00FF00?style=flat-square&labelColor=101810&color=00FF00" />
 </p>
 
+<br>
 
----
-
-<!-- ================= ABOUT ME ================= -->
+<!-- ================= ABOUT ================= -->
 
 ## About Me
 
-Hi! I'm **Amirali Nasiri**, a Computer Science student at **Shahid Beheshti University**.
+I'm Amirali Nasiri, a Computer Science student at Shahid Beheshti University, Tehran.
 
-I'm interested in building intelligent software systems, with a particular focus on:
+My interests include Artificial Intelligence, Machine Learning, Computer Vision, and LLM Engineering. I enjoy building software, exploring intelligent systems, and turning ideas into practical projects.
 
-- 🧠 **Artificial Intelligence & Machine Learning**
-- 👁️ **Computer Vision & Deep Learning**
-- 🤖 **LLM Engineering & AI Agents**
-- 💻 **Python Development & Software Engineering**
+I'm particularly interested in developing AI-powered applications, deep learning models, and LLM-based systems.
 
-I enjoy exploring new technologies, solving challenging problems, and turning ideas into practical projects.
+<br>
 
-- 🎓 B.Sc. Computer Science Student
-- 👨‍🏫 Former Teaching Assistant in university programming courses
-- 🚀 Interested in AI-powered applications and intelligent systems
+<!-- ================= TECHNOLOGIES ================= -->
 
+## Technologies
 
----
-
-<!-- ================= TECH STACK ================= -->
-
-
-## My Tech Stack
-
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,typescript&theme=dark" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,typescript,react,flask,postgres,mysql,pytorch,opencv,sklearn,git,github,gitlab,linux,vscode,solidity&theme=dark" />
 </p>
 
-### AI, Machine Learning & Computer Vision
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" />
-</p>
-
-### LLM Engineering
-<p>
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" />
-</p>
-
-### Backend & Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,postgres,mysql&theme=dark" />
-</p>
-
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react&theme=dark" />
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,linux,vscode&theme=dark" />
-</p>
-
-
----
+<br>
+<hr>
+<br>
 
 <!-- ================= INTERESTS ================= -->
 
 ## Areas of Interest
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-00FF00?style=flat-square&logo=scikitlearn&logoColor=black" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-00FF00?style=flat-square&logo=pytorch&logoColor=black" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-00FF00?style=flat-square&logo=opencv&logoColor=black" />
-  <img src="https://img.shields.io/badge/LLM%20%26%20AI%20Agents-00FF00?style=flat-square&logo=openai&logoColor=black" />
-  <img src="https://img.shields.io/badge/Software%20Engineering-00FF00?style=flat-square&logo=github&logoColor=black" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-00FF00?style=flat-square&labelColor=101810" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-00FF00?style=flat-square&labelColor=101810" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-00FF00?style=flat-square&labelColor=101810" />
+  <img src="https://img.shields.io/badge/LLM%20Engineering-00FF00?style=flat-square&labelColor=101810" />
+  <img src="https://img.shields.io/badge/AI%20Agents-00FF00?style=flat-square&labelColor=101810" />
 </p>
 
----
+<br>
+<hr>
+<br>
 
 <!-- ================= GITHUB STATS ================= -->
 
@@ -108,37 +72,33 @@ I enjoy exploring new technologies, solving challenging problems, and turning id
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=amiralinasiri27&theme=chartreuse-dark&hide_border=true&area=true" />
 </p>
 
----
+<br>
 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 
-## Contribution Graph
+## Contributions
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/amiralinasiri27/amiralinasiri27/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>
 
----
+<br>
+<hr>
+<br>
 
-<!-- ================= CONNECT ================= -->
+<!-- ================= CONTACT ================= -->
 
-## Connect With Me
-
-<p align="center">
+<div align="center">
   <a href="mailto:amirnasiri1383710@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="27" />
   </a>
   <a href="https://www.linkedin.com/in/amirali-nasiri-370646283/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="27" />
   </a>
   <a href="https://gitlab.com/amirnasiri1383710">
-    <img src="https://img.shields.io/badge/GitLab-FCA121?style=for-the-badge&logo=gitlab&logoColor=white" />
+    <img src="https://img.shields.io/static/v1?message=GitLab&logo=gitlab&label=&color=FCA121&logoColor=white&style=for-the-badge" height="27" />
   </a>
   <a href="https://www.instagram.com/amirali__nasiri_/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=cd486b&logoColor=white&style=for-the-badge" height="27" />
   </a>
-</p>
-
-<p align="center">
-  <i>"Building things, learning continuously, and turning ideas into code."</i>
-</p>
+</div>
