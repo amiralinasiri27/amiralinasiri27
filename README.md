@@ -13,10 +13,6 @@
   Python Developer | AI/ML Enthusiast
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HOPE-00FF00?style=flat-square&labelColor=101810&color=00FF00" />
-</p>
-
 <br>
 
 <!-- ================= ABOUT ================= -->
