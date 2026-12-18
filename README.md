@@ -1,61 +1,130 @@
-<!-- <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&pause=1000&color=00FF00&center=true&vCenter=true&width=500&lines=----HOPE----"/>
-  </a>
-</p> -->
+
+<!-- ================= HEADER ================= -->
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=80&pause=1000&color=00FF00&center=true&vCenter=true&width=1000&height=80&lines=----HOPE----" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=65&pause=1200&color=00FF00&center=true&vCenter=true&width=1000&height=100&lines=----+HOPE+----;AMIRALI+NASIRI;COMPUTER+SCIENCE+STUDENT" alt="Typing SVG" />
+</p>
+
+<h3 align="center">
+  Computer Science Student | Python Developer | AI/ML Enthusiast
+</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=amiralinasiri27&style=flat-square&color=00FF00&label=PROFILE+VIEWS" alt="Profile Views"/>
+</p>
+
+---
+
+<!-- ================= ABOUT ME ================= -->
+
+## About Me
+
+Hi! I'm **Amirali Nasiri**, a Computer Science student at **Shahid Beheshti University**, Tehran.
+
+I'm interested in software development and Artificial Intelligence, especially Machine Learning, Deep Learning, and Computer Vision.
+
+- 🎓 B.Sc. Computer Science Student
+- 💻 Interested in Python Development and AI Engineering
+- 🧠 Exploring Machine Learning, Deep Learning, and LLM-based Systems
+- 👨‍🏫 Former Teaching Assistant for university programming courses
+- 🚀 Always learning, building, and experimenting with new technologies
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+## My Tech Stack
+
+### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,typescript&theme=dark" />
+</p>
+
+### Backend & Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flask,postgres,mysql&theme=dark" />
+</p>
+
+### Frontend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" />
+</p>
+
+### Tools & Platforms
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,linux,vscode&theme=dark" />
+</p>
+
+### Other Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=solidity&theme=dark" />
+</p>
+
+---
+
+<!-- ================= INTERESTS ================= -->
+
+## Areas of Interest
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-00FF00?style=flat-square&logo=scikitlearn&logoColor=black" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-00FF00?style=flat-square&logo=pytorch&logoColor=black" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-00FF00?style=flat-square&logo=opencv&logoColor=black" />
+  <img src="https://img.shields.io/badge/LLM%20%26%20AI%20Agents-00FF00?style=flat-square&logo=openai&logoColor=black" />
+  <img src="https://img.shields.io/badge/Software%20Engineering-00FF00?style=flat-square&logo=github&logoColor=black" />
+</p>
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+## GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amiralinasiri27&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amiralinasiri27&layout=compact&theme=chartreuse-dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=amiralinasiri27&theme=chartreuse-dark&hide_border=true&area=true" />
+</p>
+
+---
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+## Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/amiralinasiri27/amiralinasiri27/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+</p>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## Connect With Me
+
+<p align="center">
+  <a href="mailto:amirnasiri1383710@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/amirali-nasiri-370646283/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://gitlab.com/amirnasiri1383710">
+    <img src="https://img.shields.io/badge/GitLab-FCA121?style=for-the-badge&logo=gitlab&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/amirali__nasiri_/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 
-<br>
-
-### Hi I'm Amirali Nasiri, Computer Science student at Shahid Beheshti University, Tehran.
-
-<br>
-
-## My Tools and Technologies
-
-<div align="center">
-
-<div style="display: flex; align-items: center; justify-content: center; gap: 5px; flex-wrap: wrap;">
-  <img src="icons/git.svg" alt="git" height="50" width="50">
-  <img src="icons/postgres.svg" alt="postgres" height="50" width="50">
-  <img src="icons/c++.svg" alt="c++" height="50" width="50">
-  <img src="icons/java.svg" alt="java" height="50" width="50">
-  <img src="icons/python.svg" alt="python" height="50" width="50">
-  <img src="icons/logo-javascript.svg" alt="javascript" height="50" width="50">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg" alt="TypeScript" height="50" width="50">
-  <img src="icons/react-2.svg" alt="react" height="50" width="50">
-  <img src="icons/solidity-svgrepo-com.svg" alt="solidity" height="50" width="50">
-</div>
-
-</div>
-
-<br>
-<hr>
-<br>
-
-<div align="center">
-  <a href="https://www.instagram.com/amirali__nasiri_?igsh=aW82cmxvYzRtOHZj" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=cd486b&logoColor=white&labelColor=&style=for-the-badge" height="27" alt="instagram logo"  />
-  </a>
-  <a href="mailto:amirnasiri1383710@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="27" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/amirali-nasiri-370646283/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="27" alt="linkedin logo"  />
-  </a>
-  <a href="https://gitlab.com/amirnasiri1383710" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitLab&logo=gitlab&label=&color=FCA121&logoColor=white&labelColor=&style=for-the-badge" height="27" alt="gitlab logo"  />
-  </a>
-</div>
-
-<!-- <br>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amiralinasiri27&theme=darcula&show_icons=true&hide_border=true&count_private=true" alt="Stats1" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amiralinasiri27&theme=darcula&show_icons=true&hide_border=true&layout=compact" alt="Stats2" height="150">
-</div> -->
+<p align="center">
+  <i>"Building things, learning continuously, and turning ideas into code."</i>
+</p>
