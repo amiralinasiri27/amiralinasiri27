@@ -32,7 +32,7 @@ I'm particularly interested in developing AI-powered applications, deep learning
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,typescript,react,flask,postgres,mysql,pytorch,opencv,sklearn,git,github,linux,solidity&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,typescript,react,flask,postgres,mysql,pytorch,opencv,git,github,linux,solidity&theme=dark" />
 </p>
 
 <br>
