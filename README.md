@@ -1,17 +1,23 @@
 
 <!-- ================= HEADER ================= -->
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=65&pause=1200&color=00FF00&center=true&vCenter=true&width=1000&height=100&lines=----+HOPE+----;AMIRALI+NASIRI;COMPUTER+SCIENCE+STUDENT" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=65&pause=1500&color=00FF00&center=true&vCenter=true&width=1000&height=100&lines=AMIRALI+NASIRI" />
 </p>
 
 <h3 align="center">
-  Computer Science Student | Python Developer | AI/ML Enthusiast
+  Computer Science Student at Shahid Beheshti University
 </h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=amiralinasiri27&style=flat-square&color=00FF00&label=PROFILE+VIEWS" alt="Profile Views"/>
+  Python Developer | AI/ML Enthusiast
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HOPE-00FF00?style=for-the-badge&labelColor=101810&color=00FF00" />
+</p>
+
 
 ---
 
@@ -19,51 +25,59 @@
 
 ## About Me
 
-Hi! I'm **Amirali Nasiri**, a Computer Science student at **Shahid Beheshti University**, Tehran.
+Hi! I'm **Amirali Nasiri**, a Computer Science student at **Shahid Beheshti University**.
 
-I'm interested in software development and Artificial Intelligence, especially Machine Learning, Deep Learning, and Computer Vision.
+I'm interested in building intelligent software systems, with a particular focus on:
+
+- 🧠 **Artificial Intelligence & Machine Learning**
+- 👁️ **Computer Vision & Deep Learning**
+- 🤖 **LLM Engineering & AI Agents**
+- 💻 **Python Development & Software Engineering**
+
+I enjoy exploring new technologies, solving challenging problems, and turning ideas into practical projects.
 
 - 🎓 B.Sc. Computer Science Student
-- 💻 Interested in Python Development and AI Engineering
-- 🧠 Exploring Machine Learning, Deep Learning, and LLM-based Systems
-- 👨‍🏫 Former Teaching Assistant for university programming courses
-- 🚀 Always learning, building, and experimenting with new technologies
+- 👨‍🏫 Former Teaching Assistant in university programming courses
+- 🚀 Interested in AI-powered applications and intelligent systems
+
 
 ---
 
 <!-- ================= TECH STACK ================= -->
 
+
 ## My Tech Stack
 
 ### Programming Languages
-
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript,typescript&theme=dark" />
 </p>
 
-### Backend & Databases
+### AI, Machine Learning & Computer Vision
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" />
+</p>
 
-<p align="left">
+### LLM Engineering
+<p>
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" />
+</p>
+
+### Backend & Databases
+<p>
   <img src="https://skillicons.dev/icons?i=flask,postgres,mysql&theme=dark" />
 </p>
 
 ### Frontend
-
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=react&theme=dark" />
 </p>
 
 ### Tools & Platforms
-
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=git,github,gitlab,linux,vscode&theme=dark" />
 </p>
 
-### Other Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=solidity&theme=dark" />
-</p>
 
 ---
 
